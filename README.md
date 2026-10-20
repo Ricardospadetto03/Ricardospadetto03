@@ -18,7 +18,7 @@ Estou no último período de **Sistemas de Informação na Univale** (conclusão
 
 Atualmente sou **estagiário de TI na DP Serviços**, onde atuo na implantação e nos testes do **Thor**, um agente de inteligência artificial que edita planilhas, organiza arquivos e responde dúvidas internas, além de dar suporte aos colaboradores. Meu TCC estuda o **uso de IA como suporte à tomada de decisão gerencial em pequenas empresas**.
 
-Estou em busca da **primeira oportunidade em TI** como Desenvolvedor Júnior, Analista ou em programas de trainee.
+Estou em busca da **primeira oportunidade em TI** como Desenvolvedor Júnior ou em programa de trainee.
 
 ## Tecnologias
 
@@ -49,11 +49,14 @@ Estou em busca da **primeira oportunidade em TI** como Desenvolvedor Júnior, An
 ## Projetos
 
 ### Essencial Cosméticos · sistema de gestão para cliente real
-Sistema de gestão de **estoque, vendas, comandas e caixa** em uso por uma loja de cosméticos. Tem login com perfis de acesso (administrador e funcionário), alertas de estoque mínimo e validade, lista de reposição, relatórios em PDF e backup automático diário.
+Sistema de gestão comercial em uso diário por uma loja de cosméticos de pequeno porte, que substituiu o controle em caderno e planilha: vendas por comanda, **entrada e controle de estoque**, fechamento de caixa e **dashboard mensal** com faturamento, lucro estimado e produtos mais vendidos. Tem login com perfis de acesso (administrador e funcionário), alertas de estoque mínimo e validade, lista de reposição, relatórios em PDF, backup automático diário, testes de integração e instalador desktop para Windows.
 
-`React` `Vite` `Node.js` `Express` `SQLite` `JWT` `PDFKit`
+`React` `Vite` `Node.js` `Express` `SQLite` `Electron` `JWT` `PDFKit` · [Ver repositório](https://github.com/Ricardospadetto03/essencial-cosmeticos-pdv)
 
-> Código mantido privado por ser um sistema em produção de um cliente. Posso apresentar o funcionamento em uma entrevista.
+### Dinei Motos · bot de agendamento no WhatsApp (em fase de implantação)
+Bot que faz o primeiro contato com os clientes no WhatsApp de uma oficina de motos, que antes respondia cada pedido de agendamento manualmente. Entende datas escritas em linguagem natural, garante uma revisão por dia com transações no Firestore, envia lembretes na véspera e alimenta um painel web com a agenda em tempo real. 260 verificações em testes automatizados.
+
+`Node.js` `Firebase` `Firestore` · [Ver repositório](https://github.com/Ricardospadetto03/bot-de-atendimento-dinei-motos)
 
 ### Quatro Patas · sistema de gestão veterinária (em equipe)
 Projeto Integrador da Univale para a Associação Quatro Patas (Divinolândia de Minas/MG): cadastro de pets, tutores, colaboradores, vacinas e atendimentos, com relatórios em PDF e API documentada com Swagger.
@@ -66,14 +69,12 @@ App em Java para cadastro e listagem de clientes com banco local SQLite e busca 
 `Java` `Android Studio` `SQLite` `API REST` · [Ver repositório](https://github.com/Ricardospadetto03/app-cadastro-clientes-android)
 
 ### Outros trabalhos
-- **Dinei Motos:** app de agendamento para oficina de motos, com Firebase e funcionamento como PWA.
-- **EVO Escapamentos:** protótipo de loja virtual com Bootstrap 5 e finalização de pedido pelo WhatsApp.
 - **API REST com Node.js e MySQL:** API CRUD com rotas, controllers e banco relacional, testada no Insomnia.
 - **Dashboard em Power BI:** análise de afastamentos de servidores públicos federais com dados abertos (dados.gov.br), com limpeza de dados e drill-down.
 
 ## Formação
 
-- **Bacharelado em Sistemas de Informação** · Univale (2022 – 2026, em conclusão)
+- **Bacharelado em Sistemas de Informação** · Univale (2023 – 2026, em conclusão)
 - TCC: *Uso de Inteligência Artificial como suporte à tomada de decisão gerencial em pequenas empresas*
 - Cursos complementares · Fundação Bradesco (2026): Administrando Banco de Dados (15h), Empreendedorismo e Inovação (12h), Fundamentos de TI: Hardware e Software (7h), Crie um Site Simples com HTML, CSS e JavaScript (2h), Comunicação e Mobilização com IA (2h)
 
